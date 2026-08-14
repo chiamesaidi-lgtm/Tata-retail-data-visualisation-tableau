@@ -51,4 +51,4 @@ Analyzed TATA's 2011 Online Retail dataset (~500k transactions) to answer 4 stra
 Tableau Desktop, Microsoft Excel, Data Cleaning, Storytelling
 
 ### 🔗 Connect
-Built by [Your Name] - Open to Data Analyst internships
+Built by [CHIA MESAIDI GOSHI] - Open to Data Analyst internships
